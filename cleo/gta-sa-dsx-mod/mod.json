@@ -1,0 +1,7 @@
+{
+  "name": "GTA SA DSX Mod",
+  "version": "0.1.0",
+  "description": "Adaptive triggers, haptics and lightbar for GTA: San Andreas - The Definitive Edition through DSX.",
+  "permissions": ["dll", "mem"],
+  "entries": ["index.js"]
+}
