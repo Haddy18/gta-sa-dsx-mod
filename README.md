@@ -29,10 +29,15 @@ The effects stop and the controller goes back to your DSX profile when the game
 window is not focused, in the pause menu, on loading screens and after the
 player dies or is arrested.
 
+> **Store support:** this mod is only implemented for the **Rockstar Games
+> Launcher** version of the game. The **Steam** version is not supported yet;
+> see [#1](https://github.com/Haddy18/gta-sa-dsx-mod/issues/1).
+
 ## Requirements
 
-- GTA: San Andreas – The Definitive Edition on PC (RGL, Steam or Epic) with a
-  version supported by CLEO Redux 1.6 or newer (for example `1.0.17.38838`,
+- GTA: San Andreas – The Definitive Edition on PC (**Rockstar Games
+  Launcher**) with a version supported by CLEO Redux 1.6 or newer (for example
+  `1.0.17.38838`,
   `1.0.17.39540`, `1.0.112.6680`, `1.0.113.21181`).
 - [CLEO Redux](https://re.cleo.li/) 1.6 or newer installed in the game folder
   (`...\Gameface\Binaries\Win64\`), with Ultimate ASI Loader (`dinput8.dll` or
